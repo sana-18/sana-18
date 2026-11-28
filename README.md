@@ -13,13 +13,13 @@
 Welcome to my GitHub! 
 I'm a Master's graduate in **IoT & Big Data** at **INPT Rabat** with a background in **Artificial Intelligence & Data Science**.
 
-I'm passionate about transforming data into actionable insights through **Artificial Intelligence**, **Data Analytics**, **Machine Learning**, and **Business Intelligence**.
+I'm passionate about transforming data into actionable insights through **Data Analytics**, **Machine Learning**, and **Business Intelligence**.
 
 My interests lie in solving business problems using data, from collection and preparation to visualization, predictive analytics, and decision support.
 
 I'm building my expertise in:
 
-- 📊 Data Science & Data Analytics & AI 
+- 📊 Data Science & Data Analytics  
 - 📈 Business Intelligence
 - 🤖 Machine Learning
 - 🐍 Python
