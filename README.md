@@ -130,7 +130,6 @@ Projects involving intelligent applications, natural language processing, multim
 
 A prototype combining thermal imaging and patient data to support breast cancer risk assessment and patient follow-up. Explores MedGemma-4B for zero-shot risk classification and natural-language explanations.
 
-`Python` `PyTorch` `Hugging Face` `MedGemma` `TypeScript`
 
 ### [RevoFin](https://github.com/sana-18/Revofin-Regional-Investment-Platform)
 **AI-Powered Regional Investment Intelligence**
@@ -142,7 +141,6 @@ An AI-powered platform designed to help investors explore investment opportuniti
 
 A conversational chatbot for IT interview preparation, offering technical explanations, coding practice, interview guidance and personalized feedback using Llama through the Groq API.
 
-`Python` `Django` `Llama` `Groq API` `SQLite`
 
 ### [ArabOpin](https://github.com/sana-18/Arabic-Opinion-Analysis-Classification)
 **Arabic Opinion Analysis & Classification**
@@ -191,14 +189,11 @@ Projects focused on transforming raw data into actionable insights through analy
 
 Analysis of Morocco's Relative Wealth Index across regions, provinces and communes using spatial joins, point-in-polygon analysis, geographic aggregation and visualization.
 
-`Python` `GeoPandas` `Pandas` `Data Visualization`
 
 ### [Credit Card Default Risk Analysis](https://github.com/sana-18/Credit-Card-Default-Risk-Analysis)
 **Business Intelligence Dashboard**
 
 An interactive Power BI dashboard analyzing default risk across 30,000 credit card clients, using Power Query transformations, data modelling and custom DAX measures.
-
-`Power BI` `Power Query` `DAX` `Data Analytics`
 
 ---
 
