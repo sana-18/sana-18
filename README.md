@@ -186,14 +186,14 @@ A predictive machine learning system for identifying customer churn patterns and
 
 Projects focused on transforming raw data into actionable insights through analytics, visualization and reporting.
 
-### 🇲🇦 [Morocco Wealth Index](https://github.com/sana-18/morocco-wealth-index-poverty-mapping)
+### [Morocco Wealth Index](https://github.com/sana-18/morocco-wealth-index-poverty-mapping)
 **Geospatial Analysis & Poverty Mapping**
 
 Analysis of Morocco's Relative Wealth Index across regions, provinces and communes using spatial joins, point-in-polygon analysis, geographic aggregation and visualization.
 
 `Python` `GeoPandas` `Pandas` `Data Visualization`
 
-###  [Credit Card Default Risk Analysis](https://github.com/sana-18/Credit-Card-Default-Risk-Analysis)
+### [Credit Card Default Risk Analysis](https://github.com/sana-18/Credit-Card-Default-Risk-Analysis)
 **Business Intelligence Dashboard**
 
 An interactive Power BI dashboard analyzing default risk across 30,000 credit card clients, using Power Query transformations, data modelling and custom DAX measures.
