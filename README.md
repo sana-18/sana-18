@@ -28,19 +28,19 @@
 
 I'm a **Master's graduate in IoT & Big Data from INPT Rabat**, with a background in **Artificial Intelligence and Data Science**.
 
-I enjoy exploring how data and AI can solve real-world problems — from data processing and predictive modelling to intelligent applications and business decision support.
+I enjoy exploring how data and AI can solve real-world problems: from data processing and predictive modelling to intelligent applications and business decision support.
 
 My interests and areas of focus include:
 
-- 🤖 **Artificial Intelligence:** Generative AI, LLMs, RAG and multi-agent systems.
-- 🧠 **Data Science & Machine Learning:** Predictive modelling, deep learning and experimentation.
-- 📊 **Data Analytics & Business Intelligence:** Exploratory analysis, data visualization and business intelligence.
+- **Artificial Intelligence:** Generative AI, LLMs, RAG and multi-agent systems.
+- **Data Science & Machine Learning:** Predictive modelling, deep learning and experimentation.
+- **Data Analytics & Business Intelligence:** Exploratory analysis, data visualization and business intelligence.
 
 I'm particularly interested in building practical solutions that connect data, analytical thinking and AI technologies.
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 ### 🐍 Programming & Data Analysis
 
@@ -121,68 +121,68 @@ I'm particularly interested in building practical solutions that connect data, a
 
 # 🌟 Featured Projects
 
-## 🤖 01. AI & Generative AI
+## 01. AI & Generative AI
 
 Projects involving intelligent applications, natural language processing, multimodal AI and AI-powered solutions.
 
-### 🩺 [LallaCare](https://github.com/sana-18/LallaCare)
+### [LallaCare](https://github.com/sana-18/LallaCare)
 **Multimodal AI – Breast Cancer Risk Assessment**
 
 A prototype combining thermal imaging and patient data to support breast cancer risk assessment and patient follow-up. Explores MedGemma-4B for zero-shot risk classification and natural-language explanations.
 
 `Python` `PyTorch` `Hugging Face` `MedGemma` `TypeScript`
 
-### 💼 [RevoFin](https://github.com/sana-18/Revofin-Regional-Investment-Platform)
+### [RevoFin](https://github.com/sana-18/Revofin-Regional-Investment-Platform)
 **AI-Powered Regional Investment Intelligence**
 
 An AI-powered platform designed to help investors explore investment opportunities and identify promising regions and sectors in Morocco.
 
-### 💬 [PrepMate](https://github.com/sana-18/PrepMate-AI-Interview-Prep-Chatbot)
+### [PrepMate](https://github.com/sana-18/PrepMate-AI-Interview-Prep-Chatbot)
 **AI Interview Preparation Assistant**
 
 A conversational chatbot for IT interview preparation, offering technical explanations, coding practice, interview guidance and personalized feedback using Llama through the Groq API.
 
 `Python` `Django` `Llama` `Groq API` `SQLite`
 
-### 🗣️ [ArabOpin](https://github.com/sana-18/Arabic-Opinion-Analysis-Classification)
+### [ArabOpin](https://github.com/sana-18/Arabic-Opinion-Analysis-Classification)
 **Arabic Opinion Analysis & Classification**
 
 An NLP project focused on Arabic text analysis, sentiment detection and opinion classification.
 
 ---
 
-## 🧠 02. Data Science & Machine Learning
+## 02. Data Science & Machine Learning
 
 Projects focused on predictive analytics, machine learning algorithms, deep learning and model evaluation.
 
-### 🌐 [IIoT-IDS](https://github.com/sana-18/IIoT-IDS-Intrusion-Detection-System)
+### [IIoT-IDS](https://github.com/sana-18/IIoT-IDS-Intrusion-Detection-System)
 **Multi-Class Intrusion Detection System for Industrial IoT**
 
 A machine learning-based intrusion detection system for Industrial IoT networks, using data preprocessing, feature selection and comparative evaluation of classical ML and deep learning models.
 
-### 🔬 [AlSpectro-ML](https://github.com/sana-18/AlSpectro-ML)
+### [AlSpectro-ML](https://github.com/sana-18/AlSpectro-ML)
 **Aluminum Alloy Chemical Composition Prediction**
 
 A machine learning solution for predicting aluminum alloy chemical composition using spectroscopic data.
 
-### 🧠 [NeuroStress](https://github.com/sana-18/EEG-Based-Stress-Prediction-Using-Neural-Networks)
+### [NeuroStress](https://github.com/sana-18/EEG-Based-Stress-Prediction-Using-Neural-Networks)
 **EEG-Based Stress Prediction**
 
 A deep learning project using LSTM networks to classify calm and stress states from EEG signals.
 
-### 🚗 [Self-Driving Car Steering Angle Prediction](https://github.com/sana-18/Self-Driving-Car-Steering-Angle-Prediction-Simulation)
+### [Self-Driving Car Steering Angle Prediction](https://github.com/sana-18/Self-Driving-Car-Steering-Angle-Prediction-Simulation)
 **Autonomous Driving – Steering Control**
 
 A deep learning simulation for predicting steering angles in an autonomous driving scenario.
 
-### 📉 [ChurnSense](https://github.com/sana-18/Customer-Attrition-Prediction-Using-ML)
+### [ChurnSense](https://github.com/sana-18/Customer-Attrition-Prediction-Using-ML)
 **Customer Attrition Prediction**
 
 A predictive machine learning system for identifying customer churn patterns and estimating attrition risk.
 
 ---
 
-## 📊 03. Data Analytics & Business Intelligence
+##  03. Data Analytics & Business Intelligence
 
 Projects focused on transforming raw data into actionable insights through analytics, visualization and reporting.
 
@@ -193,7 +193,7 @@ Analysis of Morocco's Relative Wealth Index across regions, provinces and commun
 
 `Python` `GeoPandas` `Pandas` `Data Visualization`
 
-### 💳 [Credit Card Default Risk Analysis](https://github.com/sana-18/Credit-Card-Default-Risk-Analysis)
+###  [Credit Card Default Risk Analysis](https://github.com/sana-18/Credit-Card-Default-Risk-Analysis)
 **Business Intelligence Dashboard**
 
 An interactive Power BI dashboard analyzing default risk across 30,000 credit card clients, using Power Query transformations, data modelling and custom DAX measures.
@@ -202,7 +202,7 @@ An interactive Power BI dashboard analyzing default risk across 30,000 credit ca
 
 ---
 
-## 🏆 Awards & Recognition
+##  Awards & Recognition
 
 | Achievement | Competition | Year |
 |:---|:---|:---:|
@@ -215,13 +215,8 @@ An interactive Power BI dashboard analyzing default risk across 30,000 credit ca
 
 I'm always interested in exchanging ideas, exploring new technologies and collaborating on projects related to **Artificial Intelligence, Data Science and Data Analytics**.
 
-<div align="center">
-
-<a href="https://linkedin.com/in/sana-bakrim">LinkedIn</a> ·
-<a href="mailto:business.sanabakrim@gmail.com">Email</a> ·
-<a href="https://github.com/sana-18">GitHub</a>
-
-<br/><br/>
+- 💼 **LinkedIn**: [linkedin.com/in/sana-bakrim](https://linkedin.com/in/sana-bakrim)
+- 📧 **Email**: business.sanabakrim@gmail.com
 
 
 
