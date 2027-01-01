@@ -212,7 +212,6 @@ I'm always interested in exchanging ideas, exploring new technologies and collab
 
 
 
-<img src="https://komarev.com/ghpvc/?username=sana-18&label=Profile%20Views&color=0A66C2&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
 
