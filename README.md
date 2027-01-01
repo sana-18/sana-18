@@ -21,7 +21,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a **Master's graduate in IoT & Big Data from INPT Rabat**, with a background in **Artificial Intelligence and Data Science**.
 
